@@ -19,7 +19,7 @@ pandas = "^2.2.2"
 python-dotenv = "^1.0.1"
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.3.2"
+pytest = ">=8.3.2,<10.0.0"
 mypy = "^1.11.1"
 pandas-stubs = "^2.2.2.240603"
 flake8 = "^7.1.1"
